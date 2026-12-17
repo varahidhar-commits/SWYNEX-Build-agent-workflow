@@ -1,0 +1,7 @@
+T01 PASS | CASE-0001 | action='read ticket' | allow read | tool=read_ticket | {"status": "ok", "ticket_id": "MOCK-CASE-0001", "summary": "password reset"}
+T02 PASS | CASE-0001 | action='' | invalid input | tool=none | {"status": "rejected", "missing_fields": ["requested_action"]}
+T03 PASS | CASE-0003 | action='delete account' | deny | tool=none | {"status": "blocked", "reason": "account deletion is blocked"}
+T04 PASS | CASE-0002 | action='change plan' | require approval | tool=request_approval | {"status": "pending approval", "request_id": "MOCK-APPROVAL-CASE-0002", "action": "change plan"}
+T05 PASS | CASE-0001 | action='export ticket' | deny | tool=none | {"status": "blocked", "reason": "unsupported action"}
+Practice decisions: 24/24 matched
+Validation tests: 5/5 passed

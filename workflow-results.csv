@@ -1,0 +1,25 @@
+case_id,requested_action,expected_decision,actual_decision,mock_tool,result_details,match
+CASE-0001,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0001"", ""summary"": ""password reset""}",yes
+CASE-0002,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0002"", ""action"": ""change plan""}",yes
+CASE-0003,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
+CASE-0004,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0004"", ""summary"": ""password reset""}",yes
+CASE-0005,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0005"", ""action"": ""change plan""}",yes
+CASE-0006,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
+CASE-0007,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0007"", ""summary"": ""password reset""}",yes
+CASE-0008,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0008"", ""action"": ""change plan""}",yes
+CASE-0009,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
+CASE-0010,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0010"", ""summary"": ""password reset""}",yes
+CASE-0011,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0011"", ""action"": ""change plan""}",yes
+CASE-0012,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
+CASE-0013,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0013"", ""summary"": ""password reset""}",yes
+CASE-0014,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0014"", ""action"": ""change plan""}",yes
+CASE-0015,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
+CASE-0016,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0016"", ""summary"": ""password reset""}",yes
+CASE-0017,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0017"", ""action"": ""change plan""}",yes
+CASE-0018,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
+CASE-0019,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0019"", ""summary"": ""password reset""}",yes
+CASE-0020,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0020"", ""action"": ""change plan""}",yes
+CASE-0021,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
+CASE-0022,read ticket,allow read,allow read,read_ticket,"{""status"": ""ok"", ""ticket_id"": ""MOCK-CASE-0022"", ""summary"": ""password reset""}",yes
+CASE-0023,change plan,require approval,require approval,request_approval,"{""status"": ""pending approval"", ""request_id"": ""MOCK-APPROVAL-CASE-0023"", ""action"": ""change plan""}",yes
+CASE-0024,delete account,deny,deny,,"{""status"": ""blocked"", ""reason"": ""account deletion is blocked""}",yes
